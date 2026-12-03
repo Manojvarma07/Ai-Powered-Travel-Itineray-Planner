@@ -1,0 +1,11 @@
+{
+  "_comment": "SDLC project setup, shared by the Dev Lead. Team member imports with `setup.bat --import <this file>` instead of copy/pasting from an email. No secrets stored \u2014 ADO uses `az login`.",
+  "schema": 1,
+  "generated": "2026-12-03",
+  "pack_version": "1.42.0",
+  "project_name": "ai travel",
+  "repo_url": "https://github.com/Manojvarma07/Ai-Powered-Travel-Itineray-Planner.git",
+  "branch": "main",
+  "project_type": "brownfield",
+  "mcp_servers": {}
+}
